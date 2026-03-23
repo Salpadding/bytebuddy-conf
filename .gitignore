@@ -1,0 +1,9 @@
+.direnv
+.jdtls
+.settings
+.classpath
+.factorypath
+.project
+target
+local
+build

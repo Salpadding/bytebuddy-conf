@@ -1,0 +1,5 @@
+#!jar-search-dirs=/repo1:/repo2
+#!cp+=/path/to/foo.jar
+#!cp+=/path/to/bar.jar:/path/to/baz.jar
+#!bootcp+=/path/to/boot.jar
+retransform: true
